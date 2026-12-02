@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const highlights = [
@@ -88,8 +89,14 @@ export default function Home() {
                   </span>
                 </div>
                 <div className="py-10 text-center">
-                  <div className="mx-auto mb-6 flex size-36 items-center justify-center rounded-full border-[10px] border-white bg-teal-800 text-5xl font-medium tracking-tight text-white shadow-lg sm:size-44 sm:text-6xl">
-                    AA
+                  <div className="relative mx-auto mb-6 size-36 overflow-hidden rounded-full border-[10px] border-white bg-teal-800 shadow-lg sm:size-44">
+                    <Image
+                      src="/PHOTO-2026-02-07-09-52-44.jpg"
+                      alt="Portrait d’Aya Ariba"
+                      fill
+                      sizes="(min-width: 640px) 176px, 144px"
+                      className="object-cover object-[center_35%]"
+                    />
                   </div>
                   <p className="text-3xl font-semibold tracking-tight text-slate-900">Aya Ariba</p>
                   <p className="mt-2 text-sm text-slate-600">Soigner avec présence et humanité</p>
